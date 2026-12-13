@@ -40,3 +40,7 @@ Pedestrian street with shops and cafes. Short walk to Bolhao Market, Capela das 
 
 ## Exact apartment identity
 Airbnb listing 1455066495407495959. This page describes one apartment, not every unit at Catarina 392.
+
+## Agent edition
+- [Apartment facts and booking reference (HTML)](https://frontrowporto.com/agents/)
+- [Apartment facts and booking reference (plain text)](https://frontrowporto.com/agents/guide.txt)
